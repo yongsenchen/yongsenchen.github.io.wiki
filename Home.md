@@ -1,3 +1,1 @@
-Welcome to the yongsenchen.github.io wiki!
-
-- [./hello]
+Welcome to the http://yongsenchen.github.io wiki!
